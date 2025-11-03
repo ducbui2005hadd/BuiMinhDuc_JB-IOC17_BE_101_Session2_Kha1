@@ -1,0 +1,10 @@
+Các lệnh thực hành (dùng trong terminal psql)
+
+a. Xem tất cả các database:
+\l
+
+b. Xem tất cả các schema:
+\dn
+
+c. Xem cấu trúc bảng Books:
+\d Books
